@@ -15,7 +15,7 @@ from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, Preformatte
 # -----------------------------
 st.set_page_config(
     page_title="StudyBuddy AI — AI Study Assistant",
-    page_icon="🖋",
+    page_icon="📀",
     layout="wide",
 )
 
